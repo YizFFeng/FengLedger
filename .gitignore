@@ -1,0 +1,9 @@
+# Deny by default. Explicitly allow reviewed source files only.
+*
+!/.gitignore
+!/README.md
+!/app.ico
+!/build.py
+!/launcher.py
+!/requirements.txt
+!/记账本.html
