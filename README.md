@@ -1,5 +1,13 @@
 # FengLedger · 本地账本
 
+**© 2026 [jufeng121](https://github.com/jufeng121) · [Personal NC-SA 1.0](LICENSE) · 未经书面许可禁止商用**
+
+原创部分可免费用于非商业用途，允许学习、修改和免费分享。分发改版须保留署名、标明修改、公开完整对应源码并沿用相同许可。商业授权可通过本仓库联系作者。
+
+Non-commercial use only. Credit the author, identify changes and publish corresponding source under the same terms when sharing modifications.
+
+pywebview 适用 BSD-3-Clause，pythonnet 和 Bottle 适用 MIT。WebView2 遵循 Microsoft 条款，Python、PyInstaller 及其他运行组件各自保留原许可。
+
 ## [下载发行版](https://github.com/jufeng121/FengLedger/releases/latest)
 
 选择 **FengLedger.exe**。将程序放在可写的独立文件夹，安装 Microsoft Edge WebView2 Runtime 后双击运行。先选择收支类型、填写金额和分类并保存，再到图表查看汇总。更新前备份同目录的账本数据.json。
