@@ -1,5 +1,9 @@
 # FengLedger · 本地账本
 
+## [下载发行版](https://github.com/jufeng121/FengLedger/releases/latest)
+
+选择 **FengLedger.exe**。将程序放在可写的独立文件夹，安装 Microsoft Edge WebView2 Runtime 后双击运行。先选择收支类型、填写金额和分类并保存，再到图表查看汇总。更新前备份同目录的账本数据.json。
+
 Windows 单机记账工具，支持收支分类、多个账户、预算、图表和 JSON 备份。
 
 ## 构建
